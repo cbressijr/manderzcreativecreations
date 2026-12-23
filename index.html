@@ -1,110 +1,367 @@
-<header>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manderz Creative Creations — Handmade Shirts, Cards &amp; Crafts</title>
+  <meta name="description" content="Manderz Creative Creations offers handmade custom shirts, layered greeting cards, and decorative crafts lovingly made by hand. Custom orders welcome!">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23fae0e8'/%3E%3Cpath d='M16 5l2.5 8.5L27 16l-8.5 2.5L16 27l-2.5-8.5L5 16l8.5-2.5L16 5z' fill='%23c85678'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
   <script defer src="js/scripts.js"></script>
-  <h1>Manderz Creative Creations</h1>
-  <nav>
-    <a href="#" onclick="showPage('home')">Home</a>
-    <a href="#" onclick="showPage('shop')">Shop</a>
-    <!--<a href="#" onclick="showPage('cart')">Cart</a> -->
-    <a href="#" onclick="showPage('contact')">Contact</a>
-  </nav>
-</header>
+</head>
 <body>
-<!-- HOME PAGE -->
-<section id="home" class="page">
-  <div class="hero">
-    <h2>Handmade Shirts, Cards & Crafts</h2>
-    <p>Unique items made with care</p>
-    <p>Handmade with Heart. Worn with Pride.  
-Unique shirts, cards, and crafts—each piece lovingly made by hand and ready to tell your story.
-    </p>
-    <button class="btn" onclick="showPage('shop')">Shop Now</button>
-  </div>
-</section>
+  <!-- Decorative soft pastel ambient background accents -->
+  <div class="ambient-glow ambient-glow--rose" aria-hidden="true"></div>
+  <div class="ambient-glow ambient-glow--peach" aria-hidden="true"></div>
+  <div class="ambient-glow ambient-glow--mint" aria-hidden="true"></div>
 
-<!-- SHOP PAGE -->
-<section id="shop" class="page hidden">
-  <p>If interested in products shown please message this on the contact page With the product number</p>
-  <p>For a wider variety of photos please visit our Facebook page for many great gift ideas and products we have available.
-    Don't see anything you like? We can make custom orders for you! Just send us a message on the contact page and we will be happy to help you with your order.
-  </p>
-  <h2>Shop Products</h2>
-  <div class="product-grid">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-    <div class="product-card">
-      <img src="images/customshirt1.jpg" alt="Shirt">
-      <h3>Custom Shirts S1</h3>
-      <p>$25.00</p>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" data-page="home" onclick="return showPage('home', event)" aria-label="Manderz Creative Creations home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+            <path d="M12 1.8l2.2 6.8 6.8 2.2-6.8 2.2L12 19.8l-2.2-6.8-6.8-2.2 6.8-2.2L12 1.8z"/>
+          </svg>
+        </span>
+        <span class="brand-name">Manderz Creative Creations</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#home" class="nav-link is-active" data-page="home" aria-current="page" onclick="return showPage('home', event)">Home</a>
+        <a href="#shop" class="nav-link" data-page="shop" onclick="return showPage('shop', event)">Shop</a>
+        <!-- <a href="#cart" class="nav-link" data-page="cart" onclick="return showPage('cart', event)">Cart</a> -->
+        <a href="#contact" class="nav-link" data-page="contact" onclick="return showPage('contact', event)">Contact</a>
+      </nav>
     </div>
+  </header>
 
-    <div class="product-card">
-      <img src="images/customcard2.jpg" alt="Card">
-      <h3>Handmade Cards C1</h3>
-      <p>$12.00</p>
+  <main id="main-content" class="container site-main">
+    <!-- HOME PAGE -->
+    <section id="home" class="page is-active" aria-labelledby="hero-heading">
+      <div class="hero">
+        <div class="hero-copy">
+          <p class="hero-eyebrow">Unique items made with care</p>
+          <h1 id="hero-heading">Handmade Shirts, Cards &amp; Crafts</h1>
+          <p class="hero-lead">
+            Handmade with Heart. Worn with Pride. Unique shirts, cards, and crafts—each piece lovingly made by hand and ready to tell your story.
+          </p>
+          <div class="hero-actions">
+            <button type="button" class="btn btn-primary" onclick="showPage('shop')">
+              Shop Now
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="18" height="18" aria-hidden="true">
+                <path d="M4 10h12M11 5l5 5-5 5"/>
+              </svg>
+            </button>
+            <button type="button" class="btn btn-secondary" onclick="showPage('contact')">
+              Request a Custom Order
+            </button>
+          </div>
+          <p class="hero-note">Made to order &bull; Gift-ready &bull; Custom ideas always welcome</p>
+        </div>
+
+        <div class="hero-gallery" aria-label="Featured handmade crafts preview">
+          <button type="button" class="collage-card collage-card--main" onclick="openShopCategory('shirts')" aria-label="View Custom Shirts in shop">
+            <img src="images/customshirt1.jpg" alt="Custom handmade botanical shirt" data-fallback-label="Custom Shirts S1">
+            <span class="collage-caption">Custom Shirts · S1</span>
+          </button>
+          <button type="button" class="collage-card collage-card--top" onclick="openShopCategory('cards')" aria-label="View Handmade Cards in shop">
+            <img src="images/customcard2.jpg" alt="Handmade layered greeting card" data-fallback-label="Handmade Cards C1">
+            <span class="collage-caption">Handmade Cards · C1</span>
+          </button>
+          <button type="button" class="collage-card collage-card--bottom" onclick="openShopCategory('crafts')" aria-label="View Decorative Crafts in shop">
+            <img src="images/decorativecraft1.jpg" alt="Decorative handmade home craft" data-fallback-label="Decorative Crafts D1">
+            <span class="collage-caption">Decorative Crafts · D1</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Browse by category highlight strip -->
+      <div class="home-section">
+        <div class="section-heading-row">
+          <h2>Browse by Category</h2>
+          <button type="button" class="text-link" onclick="openShopCategory('all')">View all products →</button>
+        </div>
+
+        <div class="category-strip">
+          <button type="button" class="category-tile category-tile--rose" onclick="openShopCategory('shirts')">
+            <span class="tile-meta">Code S1 · $25.00</span>
+            <h3>Custom Shirts</h3>
+            <p>Soft, wearable pieces designed to celebrate your story and style.</p>
+          </button>
+
+          <button type="button" class="category-tile category-tile--peach" onclick="openShopCategory('cards')">
+            <span class="tile-meta">Code C1 · $12.00</span>
+            <h3>Handmade Cards</h3>
+            <p>Layered, heartfelt greeting cards crafted for birthdays, holidays &amp; moments.</p>
+          </button>
+
+          <button type="button" class="category-tile category-tile--mint" onclick="openShopCategory('crafts')">
+            <span class="tile-meta">Code D1 · $12.00 – $25.00</span>
+            <h3>Decorative Crafts</h3>
+            <p>Charming handmade accents and thoughtful gifts for home and gifting.</p>
+          </button>
+        </div>
+      </div>
+
+      <!-- Simple 3-step ordering explainer -->
+      <div class="how-it-works">
+        <h2>How Ordering Works</h2>
+        <ol class="steps-list">
+          <li>
+            <span class="step-num">1</span>
+            <div>
+              <h3>Pick Your Favorite</h3>
+              <p>Browse our shop and note the product number (like <strong>S1</strong>, <strong>C1</strong>, or <strong>D1</strong>).</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-num">2</span>
+            <div>
+              <h3>Send Us a Message</h3>
+              <p>Tap &ldquo;Inquire&rdquo; on any item or reach out via our contact form or Facebook page.</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-num">3</span>
+            <div>
+              <h3>Handmade With Care</h3>
+              <p>We&rsquo;ll confirm colors, sizes, or custom touches and lovingly craft your order.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- SHOP PAGE -->
+    <section id="shop" class="page hidden" aria-labelledby="shop-heading">
+      <div class="page-intro">
+        <p class="hero-eyebrow">Made with heart</p>
+        <h2 id="shop-heading">Shop Products</h2>
+        <p class="page-lead">
+          If you&rsquo;re interested in any product shown below, send us a message on the
+          <a href="#contact" class="inline-link" onclick="return showPage('contact', event)">Contact page</a>
+          with the product number. Don&rsquo;t see exactly what you&rsquo;re looking for? We&rsquo;re happy to create custom orders just for you!
+        </p>
+      </div>
+
+      <!-- Category Filter Bar -->
+      <div class="filter-bar" role="group" aria-label="Filter products by category">
+        <button type="button" class="filter-pill is-active" data-filter="all" aria-pressed="true">
+          All <span class="filter-count" data-count="all">3</span>
+        </button>
+        <button type="button" class="filter-pill" data-filter="shirts" aria-pressed="false">
+          Shirts <span class="filter-count" data-count="shirts">1</span>
+        </button>
+        <button type="button" class="filter-pill" data-filter="cards" aria-pressed="false">
+          Cards <span class="filter-count" data-count="cards">1</span>
+        </button>
+        <button type="button" class="filter-pill" data-filter="crafts" aria-pressed="false">
+          Crafts <span class="filter-count" data-count="crafts">1</span>
+        </button>
+      </div>
+
+      <p id="filter-status" class="sr-only" aria-live="polite">Showing all 3 products.</p>
+
+      <div class="product-grid" id="product-grid">
+        <article class="product-card" data-category="shirts">
+          <div class="product-media">
+            <img src="images/customshirt1.jpg" alt="Custom handmade shirt S1" loading="lazy" data-fallback-label="Custom Shirts S1">
+            <span class="product-code">S1</span>
+            <span class="product-tag tag--shirts">Shirts</span>
+          </div>
+          <div class="product-body">
+            <div class="product-header">
+              <h3>Custom Shirts S1</h3>
+              <p class="product-price">$25.00</p>
+            </div>
+            <p class="product-desc">Handmade shirt made to order—ask us about sizes, colors, and custom designs.</p>
+            <button type="button" class="btn btn-card" onclick="inquireProduct('S1', 'Custom Shirts S1', '$25.00')">
+              Inquire About S1
+            </button>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="cards">
+          <div class="product-media">
+            <img src="images/customcard2.jpg" alt="Handmade layered greeting card C1" loading="lazy" data-fallback-label="Handmade Cards C1">
+            <span class="product-code">C1</span>
+            <span class="product-tag tag--cards">Cards</span>
+          </div>
+          <div class="product-body">
+            <div class="product-header">
+              <h3>Handmade Cards C1</h3>
+              <p class="product-price">$12.00</p>
+            </div>
+            <p class="product-desc">One-of-a-kind greeting card crafted with layered paper details and extra care.</p>
+            <button type="button" class="btn btn-card" onclick="inquireProduct('C1', 'Handmade Cards C1', '$12.00')">
+              Inquire About C1
+            </button>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="crafts">
+          <div class="product-media">
+            <img src="images/decorativecraft1.jpg" alt="Decorative handmade craft D1" loading="lazy" data-fallback-label="Decorative Crafts D1">
+            <span class="product-code">D1</span>
+            <span class="product-tag tag--crafts">Crafts</span>
+          </div>
+          <div class="product-body">
+            <div class="product-header">
+              <h3>Decorative Crafts D1</h3>
+              <p class="product-price">$12.00 – $25.00</p>
+            </div>
+            <p class="product-desc">Thoughtful handmade décor and gift pieces, customizable to match your space or theme.</p>
+            <button type="button" class="btn btn-card" onclick="inquireProduct('D1', 'Decorative Crafts D1', '$12.00 - $25.00')">
+              Inquire About D1
+            </button>
+          </div>
+        </article>
+
+        <!--
+        Copy this card to add another product (change data-category to "shirts", "cards", or "crafts"):
+        <article class="product-card" data-category="crafts">
+          <div class="product-media">
+            <img src="images/decorativecraft2.jpg" alt="Decorative handmade craft D2" loading="lazy" data-fallback-label="Decorative Crafts D2">
+            <span class="product-code">D2</span>
+            <span class="product-tag tag--crafts">Crafts</span>
+          </div>
+          <div class="product-body">
+            <div class="product-header">
+              <h3>Decorative Crafts D2</h3>
+              <p class="product-price">$18.00</p>
+            </div>
+            <p class="product-desc">Short description of your handmade item.</p>
+            <button type="button" class="btn btn-card" onclick="inquireProduct('D2', 'Decorative Crafts D2', '$18.00')">
+              Inquire About D2
+            </button>
+          </div>
+        </article>
+        -->
+      </div>
+
+      <div id="empty-filter-state" class="empty-state hidden">
+        <p>No items in this category yet—message us for a custom creation!</p>
+        <button type="button" class="btn btn-secondary" onclick="showPage('contact')">Request a Custom Order</button>
+      </div>
+
+      <!-- Facebook showcase banner -->
+      <aside class="fb-callout" aria-label="More photos on Facebook">
+        <div class="fb-callout-copy">
+          <h3>Want to see even more creations?</h3>
+          <p>For a wider variety of photos, seasonal gift ideas, and available pieces, visit our Facebook page.</p>
+        </div>
+        <a class="btn btn-fb" href="https://www.facebook.com/profile.php?id=61563922522141&amp;sk=about" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true">
+            <path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z"/>
+          </svg>
+          Visit Facebook Page
+        </a>
+      </aside>
+    </section>
+
+    <!-- CONTACT PAGE -->
+    <section id="contact" class="page hidden" aria-labelledby="contact-heading">
+      <div class="page-intro">
+        <p class="hero-eyebrow">Say hello</p>
+        <h2 id="contact-heading">Contact Us</h2>
+        <p class="page-lead">Have a question, want to order a product number, or dreaming up a custom creation? Send us a message!</p>
+      </div>
+
+      <div class="contact-layout">
+        <form id="contact-form" action="https://formspree.io/f/mkolyzle" method="POST" class="contact-form card-surface">
+          <div id="selected-product-banner" class="selected-product-banner hidden" role="status">
+            <span id="selected-product-text"></span>
+            <button type="button" class="banner-clear" id="clear-product-btn" aria-label="Clear selected product">&times;</button>
+          </div>
+
+          <input type="hidden" id="product-code-field" name="product_code" value="">
+
+          <div class="form-row">
+            <div class="form-field">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="Jane Doe" autocomplete="name" required>
+            </div>
+
+            <div class="form-field">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell us the product number (e.g., S1, C1, D1) or describe your custom order idea..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full" id="contact-submit-btn">
+            Send Message
+          </button>
+
+          <p id="form-feedback" class="form-feedback hidden" role="status" aria-live="polite"></p>
+        </form>
+
+        <aside class="contact-sidebar">
+          <div class="contact-info card-surface">
+            <h3>Other Ways to Reach Us</h3>
+
+            <div class="info-block">
+              <span class="info-label">Email</span>
+              <div class="email-row">
+                <a href="mailto:manderzcreative@gmail.com" class="info-value">manderzcreative@gmail.com</a>
+                <button type="button" class="btn-copy" id="copy-email-btn" aria-label="Copy email address">Copy</button>
+              </div>
+            </div>
+
+            <div class="info-block">
+              <span class="info-label">Facebook</span>
+              <a href="https://www.facebook.com/profile.php?id=61563922522141&amp;sk=about" target="_blank" rel="noopener noreferrer" class="fb-profile-link">
+                <span class="fb-icon-circle" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                    <path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z"/>
+                  </svg>
+                </span>
+                <span>
+                  <strong>Manderz Creative Creations</strong>
+                  <small>Browse more photos &amp; gift ideas</small>
+                </span>
+              </a>
+            </div>
+          </div>
+
+          <div class="custom-tip card-surface">
+            <h3>Tips for Custom Orders</h3>
+            <ul>
+              <li>Include the product number (<strong>S1</strong>, <strong>C1</strong>, or <strong>D1</strong>) if asking about an item shown.</li>
+              <li>Share any favorite colors, shirt size, name, or occasion.</li>
+              <li>Let us know if you need it by a special date!</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="footer-year">2026</span> Manderz Creative Creations</p>
+
+      <div class="footer-links">
+        <a href="#home" onclick="return showPage('home', event)">Home</a>
+        <a href="#shop" onclick="return showPage('shop', event)">Shop</a>
+        <a href="#contact" onclick="return showPage('contact', event)">Contact</a>
+        <button type="button" class="sparkle-toggle" id="sparkle-toggle" aria-pressed="true">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="14" height="14" aria-hidden="true">
+            <path d="M12 2l1.9 6.1L20 10l-6.1 1.9L12 18l-1.9-6.1L4 10l6.1-1.9L12 2z"/>
+          </svg>
+          <span id="sparkle-toggle-label">Sparkles: On</span>
+        </button>
+      </div>
     </div>
-
-    <div class="product-card">
-      <img src="images/decorativecraft1.jpg" alt="Craft">
-      <h3>Decorative Crafts D1</h3>
-      <p>$12.00 - $25.00</p>
-    </div>
-
-    <!-- <div class="product-card">
-      <img src="images/decorativecraft1.jpg" alt="Craft">
-      <h3>Decorative Crafts D1</h3>
-      <p>$12.00 - $25.00</p>
-    </div> -->
-
-  </div>
-</section>
-
-<!-- CONTACT PAGE -->
-<section id="contact" class="page hidden">
-  <h2>Contact Us</h2>
-
-  <div class="contact-container">
-    <p>Have a question or want a custom order? Send us a message!</p>
-
-    <form action="https://formspree.io/f/mkolyzle" method="POST" class="contact-form">
-      <label for="name">Your Name</label>
-      <input type="text" id="name" name="name" required>
-
-      <label for="email">Your Email</label>
-      <input type="email" id="email" name="email" required>
-
-      <label for="message">Message</label>
-      <textarea id="message" name="message" rows="5" required></textarea>
-
-      <button type="submit" class="btn">Send Message</button>
-    </form>
-
-    <div class="contact-info">
-      <h3>Other Ways to Reach Us</h3>
-      <p>Email: <strong>manderzcreative@gmail.com</strong></p>
-      <a href="https://www.facebook.com/profile.php?id=61563922522141&sk=about" target="_blank">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/Facebook_icon.svg" 
-       alt="Facebook" 
-       style="width:40px; height:40px;">
-</a>
-
-    </div>
-  </div>
-</section>
-
-<footer>
-  <p>© 2024 Manderz Creative Creations</p>
-</footer>
-
-<script>
-document.addEventListener("mousemove", function(e) {
-  const sparkle = document.createElement("div");
-  sparkle.classList.add("cursor-sparkle");
-  sparkle.style.left = e.pageX + "px";
-  sparkle.style.top = e.pageY + "px";
-  document.body.appendChild(sparkle);
-
-  setTimeout(() => sparkle.remove(), 600);
-});
-</script>
-
+  </footer>
 </body>
+</html>
